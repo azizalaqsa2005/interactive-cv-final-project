@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive CV - Final Project | Experience &amp; Education</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <a href="index.html" class="logo">Interactive CV <span>| Final Project</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experience.html" class="active">Experience &amp; Education</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="page-title">Experience &amp; Academic Projects</h1>
+        <p class="page-subtitle">Selected projects across web programming, computer networks, Java and data structures, Python/AI/ML, and operating systems.</p>
+
+        <!-- Interactive Category Filter Buttons -->
+        <div class="filter-buttons" role="group" aria-label="Filter projects by domain">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="networks">Networks &amp; Communications</button>
+          <button type="button" class="filter-btn" data-filter="java">Java &amp; Data Structures</button>
+          <button type="button" class="filter-btn" data-filter="ai">Python, AI &amp; ML</button>
+          <button type="button" class="filter-btn" data-filter="os">Operating Systems</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="grid-container" id="projectsGrid">
+          <article class="card project-item" data-category="web">
+            <span class="tag">Web Development</span>
+            <h3>Interactive Online CV &amp; UI Layouts</h3>
+            <p>Multi-page responsive web interfaces built with semantic HTML5, Flexbox, CSS Grid, media queries, and vanilla JavaScript.</p>
+          </article>
+
+          <article class="card project-item" data-category="networks">
+            <span class="tag">Networks &amp; Communications</span>
+            <h3>Subnetting &amp; Wireless Propagation Labs</h3>
+            <p>Multi-subnet topologies and /27 subnetting in Cisco Packet Tracer alongside path loss and shadowing models in MATLAB.</p>
+          </article>
+
+          <article class="card project-item" data-category="java">
+            <span class="tag">Java &amp; Data Structures</span>
+            <h3>OOP &amp; Data Structures Implementations</h3>
+            <p>Object-oriented Java programs implementing core data structures such as lists, stacks, queues, trees, and search/sort logic.</p>
+          </article>
+
+          <article class="card project-item" data-category="ai">
+            <span class="tag">Python, AI &amp; Machine Learning</span>
+            <h3>Data Preprocessing &amp; Classification</h3>
+            <p>Dataset cleaning, filter/wrapper/embedded feature selection, k-NN, SVM, and cross-validation experiments in Python and Colab.</p>
+          </article>
+
+          <article class="card project-item" data-category="os">
+            <span class="tag">Operating Systems</span>
+            <h3>Linux (Ubuntu) &amp; System Labs</h3>
+            <p>Hands-on operating systems exercises in Ubuntu Linux inside virtual machines covering shell commands, processes, and file tasks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Education &amp; Technical Toolkit</h2>
+        <div class="grid-container">
+          <article class="card">
+            <h3>B.Sc. in Computer Engineering &amp; Intelligent Systems</h3>
+            <p class="muted">Faculty of Engineering, Al-Aqsa University</p>
+            <p>Undergraduate coursework covering web development, artificial intelligence, machine learning, data structures, networks, and operating systems.</p>
+          </article>
+
+          <article class="card">
+            <h3>Languages, IDEs &amp; Platforms</h3>
+            <p class="muted">Daily Engineering Environment</p>
+            <p>HTML5, CSS3, JavaScript, Python, Java, MATLAB, VS Code, Google Colab, Cisco Packet Tracer, VMware / Ubuntu, Git, and GitHub.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 AbdalAzeez Ahmad Jabari &mdash; Interactive CV (Final Project)</p>
+      <div class="footer-links">
+        <a href="https://github.com/azizalaqsa2005" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://azizalaqsa2005.github.io/interactive-cv-final-project/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
